@@ -1,0 +1,6 @@
+Flask==2.3.2
+pandas==2.2.3
+folium==0.14.0
+geopandas==0.14.0
+shapely==2.0.1
+Werkzeug==2.3.6
